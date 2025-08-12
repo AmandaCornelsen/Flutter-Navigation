@@ -152,6 +152,13 @@ class TalkPage extends StatelessWidget {
                     style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                   ),
                 ),
+                   TextButton.icon(
+            icon: Icon(Icons.arrow_back),
+            label: Text("Voltar"),
+            onPressed: () {
+              Navigator.pop(context);
+            } 
+        )
               ],
             ),
             SizedBox(height: 16),
@@ -170,8 +177,8 @@ class TalkPage extends StatelessWidget {
               style: TextStyle(fontSize: 16),
             ),
           ],
-        ),
       ),
+    )
     );
   }
-}
+} 
